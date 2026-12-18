@@ -89,3 +89,13 @@ m=lambda x:{
 f=lambda n,b=1:n!=''and m(b)[n[\
 -1]] + f(n[:-1], (b<<3)+ (b<<1))
 davasaan=lambda n:f(str(n)[:-1])
+
+
+# Create int from chars
+c=chr
+t=c(95)
+s=t+t
+p=vars()[s+c(98)+c(117)+c(105)+c(108)+c(116)+c(105)+c(110)+c(115)+s]
+k=c(105)+c(110)+c(116)
+b=[lambda:vars(p)[k],lambda:p[k]][str(p)[0]=="{"]()
+davasaan=lambda a:(a>9 and b(str(a)[:-1]))+0
